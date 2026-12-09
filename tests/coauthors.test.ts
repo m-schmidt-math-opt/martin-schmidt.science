@@ -31,8 +31,8 @@ test('BibTeX author names preserve accents, initials, particles, and both record
 });
 
 test('the complete bibliography yields the reviewed co-author index with unique clean URLs', () => {
-	assert.equal(records.length, 174);
-	assert.equal(coauthors.length, 169);
+	assert.equal(records.length, 175);
+	assert.equal(coauthors.length, 170);
 	assert.equal(new Set(coauthors.map((author) => author.id)).size, coauthors.length);
 	assert.ok(coauthors.every((author) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(author.id)));
 	assert.ok(coauthors.every((author) => coauthorPath(author) === `/publications/coauthors/${author.id}/`));
