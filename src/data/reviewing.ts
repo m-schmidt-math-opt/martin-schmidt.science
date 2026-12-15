@@ -3,8 +3,8 @@ export interface ReviewingVenue {
 	name: string;
 }
 
-// Complete source list from the old Squarespace About page. The source presents
-// these together as reviewing venues, so no finer category is inferred here.
+// The original Squarespace About list and subsequent additions from Martin Schmidt.
+// Keep the original grouping without inferring finer categories.
 export const reviewingVenues: ReviewingVenue[] = [
 	'Applied Energy',
 	'Applied Mathematical Modelling',
@@ -33,6 +33,7 @@ export const reviewingVenues: ReviewingVenue[] = [
 	'Mathematical Programming B',
 	'Mathematical Programming C',
 	'Mathematical Reviews/MathSciNet',
+	'Networks',
 	'Open Journal of Mathematical Optimization',
 	'Optimization',
 	'Optimization and Engineering',
@@ -49,7 +50,7 @@ export const reviewingVenues: ReviewingVenue[] = [
 	'Transportation Science',
 ].map((name) => ({ id: `reviewing-venue-${name.toLocaleLowerCase('en').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`, name }));
 
-export const reviewingSummary = `I have reviewed for more than 40 journals and other scholarly venues in mathematical optimization, operations research, applied mathematics, and energy systems.`;
+export const reviewingSummary = `I have reviewed for more than 35 scientific journals, as well as conferences and other scholarly venues.`;
 
 export const selectedReviewingVenues = [
 	'Mathematical Programming A',

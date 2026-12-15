@@ -9,7 +9,7 @@ import { reviewingSummary, reviewingVenues } from '../data/reviewing';
 		<p class="intro__lead">{reviewingSummary}</p>
 	</header>
 	<section class="reviewing-section" aria-label="Reviewing venues">
-		<p class="reviewing-source-note">The following is the complete reviewing list recorded on my previous academic website.</p>
+		<p class="reviewing-source-note">This list includes the venues from my previous academic website and those I’ve reviewed for since.</p>
 		<ul class="reviewing-list">
 			{reviewingVenues.map((venue) => <li id={venue.id}>{venue.name}</li>)}
 		</ul>

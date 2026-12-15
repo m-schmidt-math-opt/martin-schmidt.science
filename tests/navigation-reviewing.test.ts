@@ -23,8 +23,9 @@ test('Talks exposes the three requested section links and stable anchors', () =>
 	assert.doesNotMatch(talks, /Invited Talks|invited-talks|invitedTalks/);
 });
 
-test('reviewing page and About derive from the complete canonical old-site list', () => {
-	assert.equal(reviewingVenues.length, 41);
+test('reviewing page lists all venues and About links to it', () => {
+	assert.equal(reviewingVenues.length, 42);
+	assert.ok(reviewingVenues.some((venue) => venue.name === 'Networks'));
 	assert.equal(new Set(reviewingVenues.map((venue) => venue.id)).size, reviewingVenues.length);
 	const page = readFileSync(new URL('../src/pages/reviewing.astro', import.meta.url), 'utf8');
 	const about = readFileSync(new URL('../src/pages/about.astro', import.meta.url), 'utf8');
