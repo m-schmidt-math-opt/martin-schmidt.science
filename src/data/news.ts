@@ -55,6 +55,15 @@ if (!mipEuropeTalk) throw new Error('Missing canonical MIP Europe talk');
 // Initial entries use exact dates and facts from the canonical talks dataset.
 export const news: NewsItem[] = [
 	{
+		id: 'kleinert-et-al-preprint',
+		date: '2026-12-17',
+		category: 'Publication',
+		title: 'My new preprint with {coauthors}, “{title}”, is now available.',
+		text: 'You can find the arXiv link in the publication entry.',
+		publicationKey: 'Kleinert_et_al:2026',
+		homepage: 'automatic',
+	},
+	{
 		id: 'alker-et-al-preprint',
 		date: '2026-12-09',
 		category: 'Publication',
