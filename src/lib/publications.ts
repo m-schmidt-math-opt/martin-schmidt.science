@@ -181,6 +181,7 @@ function normalizeUrl(value: string, field: string): string | undefined {
 
 function linkLabel(field: string, href: string): string {
 	const target = `${field} ${href}`.toLowerCase();
+	if (field === 'url-solver') return 'Solver website';
 	if (field.includes('code') || field.includes('github')) return 'Code';
 	if (field.includes('data')) return 'Data';
 	if (field.includes('source')) return 'Source files';
